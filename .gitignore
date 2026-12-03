@@ -1,7 +1,7 @@
 # Power BI autosave and temporary files
 *.tmp
 *.lock
-~\$*.pbix
+~$*.pbix
 
 # Python & Jupyter virtual environment / cache
 __pycache__/
@@ -10,7 +10,9 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
-# Database files if generated dynamically (optional)
+# Source data and generated analysis files are not tracked
+/data/*.csv
+/data/*.db
 *.sqlite3-journal
 
 # System & IDE files
