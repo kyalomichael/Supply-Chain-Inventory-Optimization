@@ -6,7 +6,7 @@ A 3-page Power BI dashboard, backed by a Python and SQL analysis, of 180,519 ord
 
 Built by Michael Kyalo ([LinkedIn](https://www.linkedin.com/in/kyalo-michael-7548483b5/))
 
-**Data source:** *DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS* by Constante, Silva and Pereira, Mendeley Data, DOI 10.17632/8gx2fvg2k6.5, licensed CC BY 4.0. The dataset is not included in this repo because of its size. You can [download it from Mendeley Data](https://data.mendeley.com/datasets/8gx2fvg2k6/5).
+**Data source:** *DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS* by Constante, Silva and Pereira, Mendeley Data, DOI 10.17632/8gx2fvg2k6.5, licensed CC BY 4.0. The raw source CSV is not included; the cleaned export is available at `data/cleaned_supply_chain.csv`. You can [download the raw dataset from Mendeley Data](https://data.mendeley.com/datasets/8gx2fvg2k6/5).
 
 > The dataset has no warehouse stock levels, so this project measures **delivery performance and sales velocity**, not inventory levels.
 
@@ -117,14 +117,15 @@ These are hypotheses to test, based on the patterns above.
 
 ## Files
 
-- [`notebooks/01_supply_chain_etl_eda.ipynb`](notebooks/01_supply_chain_etl_eda.ipynb): cleaning, SQLite loading and SQL analysis, with results shown
+- [`notebooks/01_supply_chain_etl_eda.ipynb`](notebooks/01_supply_chain_etl_eda.ipynb): cleaning, SQLite loading and SQL analysis
 - [`sql/analysis_queries.sql`](sql/analysis_queries.sql): the SQL queries used in the analysis
+- [`data/cleaned_supply_chain.csv`](data/cleaned_supply_chain.csv): cleaned dataset used for analysis and the Power BI report
 - [`Supply chain and inventory optimization.pbix`](Supply%20chain%20and%20inventory%20optimization.pbix): the Power BI report (open with Power BI Desktop)
 - [`screenshots/`](screenshots): dashboard page images
 
 ### How to reproduce
 
-Download the dataset from Mendeley Data and save `DataCoSupplyChainDataset.csv` in a `data` folder next to `notebooks` and `sql`. Install pandas (`pip install pandas`), then run the notebook from top to bottom. It builds the cleaned CSV and SQLite database in the `data` folder.
+Download the raw dataset from Mendeley Data and save `DataCoSupplyChainDataset.csv` in the `data` folder next to `notebooks` and `sql`. Install pandas (`pip install pandas`), then run the notebook from top to bottom. It regenerates the checked-in cleaned CSV and builds a local SQLite database. The raw CSV and database are excluded from Git.
 
 ---
 

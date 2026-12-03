@@ -12,6 +12,7 @@ venv/
 
 # Source data and generated analysis files are not tracked
 /data/*.csv
+!/data/cleaned_supply_chain.csv
 /data/*.db
 *.sqlite3-journal
 
